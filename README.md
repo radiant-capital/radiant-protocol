@@ -4,7 +4,7 @@ Decentralized non-custodial liquidity markets protocol.
 
 # Arbitrum Rinkeby deployment addresses
 
-NOTE: This is a test deployments. RDNT is unrestricted mintable.
+NOTE: This is a test deployment. RDNT is unrestricted mintable.
 
 ```
 "LendingPoolAddressesProviderRegistry": "0xf3e07B723840b21235aB484aa38B1cd84FBd9AB5",
