@@ -53,7 +53,7 @@ contract ChefIncentivesController is Ownable {
     mapping(address => mapping(address => UserInfo)) public userInfo;
     // user => base claimable balance
     mapping(address => uint256) public userBaseClaimable;
-    // Total allocation poitns. Must be the sum of all allocation points in all pools.
+    // Total allocation points. Must be the sum of all allocation points in all pools.
     uint256 public totalAllocPoint = 0;
     // The block number when reward mining starts.
     uint256 public startTime;
