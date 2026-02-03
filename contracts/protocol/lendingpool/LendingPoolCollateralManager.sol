@@ -65,7 +65,7 @@ contract LendingPoolCollateralManager is
   }
 
   /**
-   * @dev As thIS contract extends the VersionedInitializable contract to match the state
+   * @dev As this contract extends the VersionedInitializable contract to match the state
    * of the LendingPool contract, the getRevision() function is needed, but the value is not
    * important, as the initialize() function will never be called here
    */
